@@ -10,4 +10,4 @@
     4.run Gomuku.py
     $python Gomuku.py
 ##  Screen shot
-    ![Gomuku](https://github.com/shalayiding/Gomoku-Game/blob/master/screenshot1.PNG?raw=true)
+    ![Gomoku](https://raw.githubusercontent.com/shalayiding/Gomoku-Game/master/screenshot1.PNG)
